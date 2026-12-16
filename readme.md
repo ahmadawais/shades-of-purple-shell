@@ -35,6 +35,7 @@ PR data comes from [`gh`](https://cli.github.com) in the background: the prompt 
 - **Glyphs:** Ghostty draws them. Other terminals: a [Powerline](https://github.com/powerline/fonts) or [Nerd](https://www.nerdfonts.com) font.
 - **Colors:** Shades of Purple terminal colors. Ghostty: `theme = "Shades of Purple"`. iTerm2: [Shades-of-Purple-iTerm2](https://github.com/ahmadawais/shades-of-purple-iterm2).
 - **Links:** OSC 8 hyperlinks (Ghostty, iTerm2, WezTerm, Kitty).
+- **Font (taste):** I use [Operator Mono](https://www.typography.com/fonts/operator/styles/) (paid). Free pick: [Fira Code](https://github.com/tonsky/FiraCode).
 
 `scripts/preview.sh` regenerates the image above: fake repos, the real theme, headless Chrome.
 
