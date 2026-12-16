@@ -33,7 +33,7 @@ PR data comes from [`gh`](https://cli.github.com) in the background: the prompt 
 ## Needs
 
 - **Glyphs:** Ghostty draws them. Other terminals: a [Powerline](https://github.com/powerline/fonts) or [Nerd](https://www.nerdfonts.com) font.
-- **Colors:** Shades of Purple terminal colors. Ghostty: `theme = "Shades of Purple"`. iTerm2: [Shades-of-Purple-iTerm2](https://github.com/ahmadawais/shades-of-purple-iterm2).
+- **Colors:** Shades of Purple terminal colors. Ghostty: built in, select it with `theme = "Shades of Purple"` in its config (⌘,). iTerm2: [Shades-of-Purple-iTerm2](https://github.com/ahmadawais/shades-of-purple-iterm2).
 - **Links:** OSC 8 hyperlinks (Ghostty, iTerm2, WezTerm, Kitty).
 - **Font (taste):** I use [Operator Mono](https://www.typography.com/fonts/operator/styles/) (paid). Free pick: [Fira Code](https://github.com/tonsky/FiraCode).
 
@@ -42,7 +42,7 @@ PR data comes from [`gh`](https://cli.github.com) in the background: the prompt 
 ## Shades of Purple everywhere
 
 - [VS Code](https://github.com/ahmadawais/shades-of-purple-vscode): the flagship theme
-- Terminals: [iTerm2](https://github.com/ahmadawais/shades-of-purple-iterm2) · [Hyper](https://github.com/ahmadawais/shades-of-purple-hyper) · [Alacritty](https://github.com/ahmadawais/shades-of-purple-alacritty) · [Konsole](https://github.com/ahmadawais/shades-of-purple-konsole) · [Windows Terminal](https://github.com/ahmadawais/shades-of-purple-windows-terminal) · [Cygwin](https://github.com/ahmadawais/Shades-of-Purple-Cygwin) · Ghostty (built in)
+- Terminals: [iTerm2](https://github.com/ahmadawais/shades-of-purple-iterm2) · [Hyper](https://github.com/ahmadawais/shades-of-purple-hyper) · [Alacritty](https://github.com/ahmadawais/shades-of-purple-alacritty) · [Konsole](https://github.com/ahmadawais/shades-of-purple-konsole) · [Windows Terminal](https://github.com/ahmadawais/shades-of-purple-windows-terminal) · [Cygwin](https://github.com/ahmadawais/Shades-of-Purple-Cygwin) · Ghostty (built in, select it: `theme = "Shades of Purple"` in its config, ⌘,)
 - Code: [Bat](https://github.com/ahmadawais/shades-of-purple-bat-theme) · [HighlightJS](https://github.com/ahmadawais/Shades-of-Purple-HighlightJS) · [Prism](https://github.com/FormidableLabs/prism-react-renderer/blob/master/src/themes/shadesOfPurple.js) · [Code Surfer](https://github.com/pomber/code-surfer#themes)
 - Apps: [Chrome](https://chrome.google.com/webstore/detail/ljeonhoonibcofjepiphcekbihoiaife) · [Alfred](https://github.com/ahmadawais/shades-of-purple-alfred) · [Slack](https://github.com/ahmadawais/shades-of-purple-slack) · [WordPress](https://ahmadawais.com/shades-of-purple-wordpress/)
 
