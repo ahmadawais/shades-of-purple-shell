@@ -8,11 +8,12 @@
 # glyphs: a Powerline or Nerd font, or a terminal that draws them itself (Ghostty does).
 #
 # Segments, each shown only when there's something to show:
-#   status   ✘ last command failed, ⚡ root, ⚙ background jobs, 4.2s when it took 3s or more
+#   status   ✘ last command failed, ⚡ root, ⚙ background jobs
 #   context  ❯ another user or over SSH
 #   dir      current directory
 #   git      branch: green, yellow with ± when dirty; ⇡ahead ⇣behind; REBASE 2/5, MERGING…
 #   pr       #123 in GitHub's status color, CI ✓ ✗ ●, review ★ approved ✎ changes requested
+#   time     4.2s, dim at the far right, when the last command took 3s or more
 #
 # On GitHub repos the branch, #123 and the CI mark are OSC 8 links: ⌘-click in Ghostty,
 # iTerm2, WezTerm, Kitty. PR data comes from the GitHub CLI (gh) in the background, so the
@@ -200,6 +201,8 @@ _sop_preexec() {
 
 _sop_precmd() {
   RETVAL=$?
+  # Right prompt flush with the edge. Set here because zsh resets it when TERM is assigned.
+  ZLE_RPROMPT_INDENT=0
   _sop_took=
   if [[ -n $_sop_start ]]; then
     local -F secs=$(( EPOCHREALTIME - _sop_start ))
@@ -224,13 +227,12 @@ precmd_functions=(_sop_precmd ${precmd_functions:#_sop_precmd})
 
 ### Prompt components.
 
-# Status: last command failed, root, background jobs, slow command.
+# Status: last command failed, root, background jobs.
 prompt_status() {
   local -a symbols
   [[ $RETVAL -ne 0 ]] && symbols+="%{%F{red}%}✘"
   [[ $UID -eq 0 ]] && symbols+="%{%F{yellow}%}⚡"
   (( _sop_jobs )) && symbols+="%{%F{cyan}%}⚙"
-  [[ -n $_sop_took ]] && symbols+="%{%F{#A599E9}%}$_sop_took"
   [[ -n "$symbols" ]] && prompt_segment black default "$symbols"
 }
 
@@ -296,6 +298,11 @@ prompt_pr() {
   esac
 }
 
+# Time: how long a slow command took, dim, on the right.
+prompt_time() {
+  [[ -n $_sop_took ]] && print -rn -- "%F{#6A6790}$_sop_took%f"
+}
+
 ## Main prompt.
 build_prompt() {
   prompt_status
@@ -307,3 +314,4 @@ build_prompt() {
 }
 
 PROMPT='%{%f%b%k%}$(build_prompt) '
+RPROMPT='$(prompt_time)'

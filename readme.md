@@ -16,10 +16,11 @@ Re-run to update. Oh My Zsh: sets `ZSH_THEME="shades-of-purple"`. Plain zsh: sou
 
 | Segment | Shows |
 |---|---|
-| status | `✘` last command failed, `⚡` root, `⚙` background jobs, `4.2s` when a command took 3s+ |
+| status | `✘` last command failed, `⚡` root, `⚙` background jobs |
 | dir | current directory |
 | git | branch: green, yellow + `±` when dirty. `⇡2⇣1` ahead/behind. `REBASE 2/5`, `MERGING`, `CHERRY-PICKING`… |
 | pr | `#123` in GitHub's color: open, draft, merged, closed. CI `✓` `✗` `●`. Review `★` approved, `✎` changes requested |
+| time | `4.2s`, dim at the far right, when the last command took 3s+ |
 
 On GitHub repos, ⌘-click the branch, `#123` or the CI mark to open them.
 

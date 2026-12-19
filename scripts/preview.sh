@@ -69,7 +69,7 @@ for row in "clean=clean, no PR" "dirty=uncommitted changes" "sync=2 ahead, 1 beh
 	pre=":"
 	[[ $name == slow ]] && pre='_sop_start=$(( EPOCHREALTIME - 4.2 )); (exit 1)'
 	(cd "$TMP/home/$name" && HOME="$TMP/home" XDG_CACHE_HOME="$TMP/cache" \
-		zsh -f -c "source '$THEME'; $pre; _sop_precmd; print -rP -- \"\$(build_prompt)\"") >"$TMP/$name.ansi"
+		zsh -f -c "source '$THEME'; $pre; _sop_precmd; print -rP -- \"\$(build_prompt)\"; print -rP -- \"\$(prompt_time)\"") >"$TMP/$name.ansi"
 	args+=("$TMP/$name.ansi=${row#*=}")
 done
 
